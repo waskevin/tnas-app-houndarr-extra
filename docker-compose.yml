@@ -1,0 +1,23 @@
+version: "3.8"
+services:
+  houndarr-extra-tnas:
+    image: ghcr.io/av1155/houndarr@sha256:7cc39608c658dc140a11d0e154ba446e4da52550dc7d323db5af746ba4617003
+    restart: unless-stopped
+    user: "1000:1000"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    ports:
+      - "35654:8877"
+    volumes:
+      - ./app-data:/data
+    environment:
+      - TZ=Asia/Shanghai
+      - PUID=1000
+      - PGID=1000
+
+x-app-meta:
+  web:
+    port: 35654
+    protocol: http
