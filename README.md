@@ -10,3 +10,4 @@ Houndarr is an AGPL-3.0 self-hosted media backlog search web application.
 
 This repository contains offline packaging materials only and has not been submitted to TerraMaster.
 Runtime evidence: `publish/extra100-houndarr-runtime-x86-20261204.json` and `publish/extra100-houndarr-runtime-arm64-20261204.json`.
+- Package version: `1.0.0`
